@@ -1,0 +1,69 @@
+/* chave: value  */     
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("B612_20250329_143116_967.jpg") no-repeat center center;
+        
+
+    background-size: cover;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    padding: 20px;
+    position: relative;
+}
+
+.header {
+    border: 1px solid #cecbcb8b;
+    border-radius: 10px;
+    padding: 10px;
+    /* overflow: hidden; */
+    /* /* height: 100vh; */
+    width: 100%; */
+    height: 50px;
+    background-color: rgba(149,165,165,0,2);
+    backdrop-filter:blur(5px);
+    /* z-index: 99; */
+    position: absolute;
+    bottom:40px;
+    width: 100%;
+    text-align: center;
+}
+.header-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover; 
+}
+.nav-list {
+    margin-bottom: 10px;
+}
+p{
+    color: rgb(24, 14, 1);
+    text-align: center;
+    font-size:2rem ;
+
+}
+
+h1{
+    text-align: center;
+    color: rgb(255, 0, 157);
+}
+/* unidades de medida:
+    - px: pixel
+    - %: porcentagem
+    - em: tamanho da fonte
+    - rem: tamanho da fonte do root
+    - vw: largura da viewport - width
+    - vh: altura da viewport - height
+    - cm: centimetro
+    - mm: milimetro
+    - in: polegada
+    - pt: ponto
+    - pc: paica
+*/
